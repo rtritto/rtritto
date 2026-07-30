@@ -2,7 +2,7 @@
 
 I'm passionate about building modern, fast, and highly optimized web applications. I love experimenting with cutting-edge technologies and contributing to the open-source ecosystem.
 
-[Contact me](https://rtritto.vercel.app) for collaboration or questions!
+[**✉︎ Contact Me**](https://rtritto.vercel.app) for collaboration or questions!
 <!--
 **rtritto/rtritto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
