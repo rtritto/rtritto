@@ -54,6 +54,7 @@ Here are some ideas to get you started:
 - [Yarn Berry](https://github.com/templates-ecosystem/template-yarn-berry)
 - [Vike Lite + React + daisyUI + Hono](https://github.com/templates-ecosystem/template-vike-lite-react-daisyui-hono)
 - [Vike Lite + SolidJS + daisyUI + Hono](https://github.com/templates-ecosystem/template-vike-lite-solid-daisyui-hono)
+- [Vike Lite + Svelte + daisyUI + Hono](https://github.com/templates-ecosystem/template-vike-lite-svelte-daisyui-hono)
 - [Vike Lite + Vue + daisyUI + Hono](https://github.com/templates-ecosystem/template-vike-lite-vue-daisyui-hono)
 
 ### 💡 Project Ideas
