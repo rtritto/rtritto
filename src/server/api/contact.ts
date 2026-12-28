@@ -10,15 +10,6 @@ const ContactSchema = z.object({
   turnstileToken: z.string().min(1).max(2048).optional()
 })
 
-type TurnstileVerifyResponse = {
-  success: boolean
-  'error-codes'?: string[]
-  hostname?: string
-  challenge_ts?: string
-  action?: string
-  cdata?: string
-}
-
 function sanitizeForSubject(value: string) {
   return value.replaceAll(/[\r\n]/g, ' ').slice(0, 100)
 }
@@ -32,6 +23,14 @@ function getClientIp(c: Context) {
 }
 
 async function verifyTurnstile(c: Context, token: string) {
+  type TurnstileVerifyResponse = {
+    success: boolean
+    'error-codes'?: string[]
+    hostname?: string
+    challenge_ts?: string
+    action?: string
+    cdata?: string
+  };
   const secret = process.env.TURNSTILE_SECRET_KEY
   if (!secret) {
     console.error('Missing TURNSTILE_SECRET_KEY')

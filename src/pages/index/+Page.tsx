@@ -1,7 +1,5 @@
 import { createSignal, onCleanup, onSettled, Switch, Match, createMemo } from 'solid-js'
 
-type FormStatus = 'idle' | 'success' | 'error' | 'rate_limited' | 'captcha_error'
-
 declare global {
   var turnstile: {
     render: (container: string | HTMLElement, options: any) => string
@@ -11,6 +9,7 @@ declare global {
 }
 
 export default function Page() {
+  type FormStatus = 'idle' | 'success' | 'error' | 'rate_limited' | 'captcha_error';
   const [isSubmitting, setIsSubmitting] = createSignal(false)
   const [formStatus, setFormStatus] = createSignal<FormStatus>('idle')
   const [turnstileToken, setTurnstileToken] = createSignal('')
