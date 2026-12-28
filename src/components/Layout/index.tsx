@@ -1,9 +1,9 @@
 import '@/styles/styles.css'
 import '@/styles/tailwind.css'
 
-import type { Component, JSX } from 'solid-js'
+import type { Component, Element } from 'solid-js'
 
-export const Layout: Component<{ children: JSX.Element }> = (props) => {
+export const Layout: Component<{ children: Element }> = (props) => {
   return (
     <div class="flex min-h-screen flex-col">
       <div class="flex-1">

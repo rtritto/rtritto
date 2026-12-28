@@ -1,12 +1,12 @@
 import { defineConfig } from 'eslint/config'
-import pluginEslint from 'typescript-eslint'
+import pluginTypescript from 'typescript-eslint'
 import pluginUnicorn from 'eslint-plugin-unicorn'
-import pluginSolid from 'eslint-plugin-solid/configs/typescript'
+import pluginSolid from 'eslint-plugin-solid/configs/v2'
 import pluginTailwindcss from 'eslint-plugin-tailwindcss'
 
 export default defineConfig({
   extends: [
-    pluginEslint.configs.recommended,
+    pluginTypescript.configs.recommended,
     pluginUnicorn.configs.recommended,
     pluginSolid,
     pluginTailwindcss.configs.recommended

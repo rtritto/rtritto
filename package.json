@@ -16,16 +16,18 @@
     "od": "yarn outdated"
   },
   "dependencies": {
-    "solid-js": "^1.9.14"
+    "@solidjs/web": "^2.0.6",
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@hono/node-server": "^2.2.0",
+    "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@yarnpkg/sdks": "^3.3.2",
     "daisyui": "^5.8.3",
     "eslint": "^10.17.0",
-    "eslint-plugin-solid": "^0.14.5",
+    "eslint-plugin-solid": "0.20.1",
     "eslint-plugin-tailwindcss": "4.3.0",
     "eslint-plugin-unicorn": "^72.0.0",
     "hono": "^5.0.6",
@@ -36,9 +38,8 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0",
     "vike-lite": "^1.22.0",
-    "vike-lite-solid": "^1.10.14",
+    "vike-lite-solid": "^2.1.0",
     "vite": "^8.4.6",
-    "vite-plugin-solid": "^2.11.13",
     "zod": "^4.6.7"
   },
   "files": [

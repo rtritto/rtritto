@@ -1,4 +1,4 @@
-import { createSignal, onCleanup, onMount, Switch, Match, createMemo } from 'solid-js'
+import { createSignal, onCleanup, onSettled, Switch, Match, createMemo } from 'solid-js'
 
 type FormStatus = 'idle' | 'success' | 'error' | 'rate_limited' | 'captcha_error'
 
@@ -35,7 +35,7 @@ export default function Page() {
     if (turnstileWidgetId && globalThis.turnstile) globalThis.turnstile.reset(turnstileWidgetId)
   }
 
-  onMount(() => {
+  onSettled(() => {
     const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY
 
     if (!siteKey) {
@@ -172,7 +172,7 @@ export default function Page() {
 
           <div class="card border border-base-300 bg-base-100/95 shadow-2xl shadow-primary/10 backdrop-blur">
             <div class="card-body">
-              <form onSubmit={handleContact} class="space-y-5" aria-busy={isSubmitting()}>
+              <form onSubmit={handleContact} class="space-y-5" aria-busy={isSubmitting() ? 'true' : 'false'}>
                 <div class="form-control">
                   <label class="label" for="name">
                     <span class="label-text font-medium">Name + Surname</span>
@@ -185,15 +185,14 @@ export default function Page() {
                     type="text"
                     name="name"
                     required
-                    minLength={2}
-                    maxLength={100}
+                    minlength={2}
+                    maxlength={100}
                     autocomplete="name"
                     placeholder="John Doe"
-                    class="input-bordered input w-full focus:input-primary"
-                    classList={{
+                    class={['input-bordered input w-full focus:input-primary', {
                       'input-error': name().trim().length > 0 && !isNameValid(),
                       'input-success': name().trim().length > 0 && isNameValid()
-                    }}
+                    }]}
                     value={name()}
                     onInput={(e) => setName(e.currentTarget.value)}
                   />
@@ -211,14 +210,13 @@ export default function Page() {
                     type="email"
                     name="email"
                     required
-                    maxLength={254}
+                    maxlength={254}
                     autocomplete="email"
                     placeholder="john@example.com"
-                    class="input-bordered input w-full focus:input-primary"
-                    classList={{
+                    class={['input-bordered input w-full focus:input-primary', {
                       'input-error': email().trim().length > 0 && !isEmailValid(),
                       'input-success': email().trim().length > 0 && isEmailValid()
-                    }}
+                    }]}
                     value={email()}
                     onInput={(e) => setEmail(e.currentTarget.value)}
                   />
@@ -237,13 +235,12 @@ export default function Page() {
                     id="message"
                     name="message"
                     required
-                    minLength={10}
-                    maxLength={5000}
-                    class="textarea-bordered textarea min-h-32 w-full focus:textarea-primary"
-                    classList={{
+                    minlength={10}
+                    maxlength={5000}
+                    class={['textarea-bordered textarea min-h-32 w-full focus:textarea-primary', {
                       'textarea-error': message().trim().length > 0 && !isMessageValid(),
                       'textarea-success': message().trim().length > 0 && isMessageValid()
-                    }}
+                    }]}
                     placeholder="How can I help you?"
                     value={message()}
                     onInput={(e) => setMessage(e.currentTarget.value)}
@@ -257,7 +254,7 @@ export default function Page() {
                     id="website"
                     type="text"
                     name="website"
-                    tabIndex={-1}
+                    tabindex={-1}
                     autocomplete="off"
                   />
                 </div>
