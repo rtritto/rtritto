@@ -65,16 +65,16 @@ export default async function contact(c: Context) {
   const contentLength = Number(c.req.header('content-length') || 0)
   if (contentLength > 15_000) return c.json({ success: false, error: 'Payload too large' }, 413)
 
-
-
-  let result: ReturnType<typeof ContactSchema.safeParse>
+  let body: unknown
   try {
-    const body = await c.req.json()
-    result = ContactSchema.safeParse(body)
-    if (!result.success) return c.json({ success: false, error: 'Invalid payload' }, 400)
-  } catch { }
+    body = await c.req.json()
+  } catch {
+    return c.json({ success: false, error: 'Invalid payload' }, 400)
+  }
+  const result = ContactSchema.safeParse(body)
+  if (!result.success) return c.json({ success: false, error: 'Invalid payload' }, 400)
 
-  const { name, email, message, website, turnstileToken } = result!.data!
+  const { name, email, message, website, turnstileToken } = result.data
   // Honeypot check: if the hidden "website" field is filled,
   // treat it as spam and return success without sending an email
   if (website) return c.json({ success: true }, 200)
