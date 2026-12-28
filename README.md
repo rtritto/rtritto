@@ -32,6 +32,7 @@ Here are some ideas to get you started:
   | Database | [MongoDB](https://www.mongodb.com)
   | PWA | [Vite PWA](https://vite-pwa-org.netlify.app)
   | Cloud Provider | [Vercel](https://vercel.com)
+  | Video/Audio Player | [vPure](https://github.com/node-ecosystem/vpure)
 
 ### 🛠️ My created Projects
 - 📻 [Radio Playlist](https://github.com/rtritto/radio-playlist) ~ [website](https://rtritto.github.io/radio-playlist) with a Playlist of Radio stations
