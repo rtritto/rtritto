@@ -76,12 +76,12 @@ A real-time fitness web app that provides **live feedback and error corrections*
 
 ### 🚀 Current Stack (used frequently)
 <a href="https://github.com/ixrzr/skills-icons">
-  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=js,ts,html,css,sass,tailwind,daisyui,solid,vike,nextjs,hono,vite,vitepwa,tsdown,puppeteer,eslint,electron,vercel,yarn,git,nodejs,python,rust,postman,mongodb,dbeaver,podman,vscode,githubcopilot,googlegemini,claudeai,chatgpt,firefox,windows,telegram,appian" />
+  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=js,ts,html,css,sass,tailwind,daisyui,solid,hono,vite,vitepwa,tsdown,puppeteer,eslint,vercel,yarn,git,nodejs,python,rust,postman,mongodb,dbeaver,podman,vscode,githubcopilot,googlegemini,claudeai,chatgpt,firefox,windows,telegram,appian" />
 </a>
 
 ### 🟡 Previous Stack (not used frequently/anymore)
 <a href="https://github.com/ixrzr/skills-icons">
-  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=react,jotai,elysia,express,materialui,bulma,vlitejs,videojs,rollupjs,pkgroll,esbuild,jest,mysql,postgresql,flutter,airflow,heroku,php,java,docker,aws,bun,eclipseide,chrome,chromium,brave,microsoftcopilot" />
+  <img align="center" src="https://skills-icons.vercel.app/api/icons?i=react,jotai,vike,nextjs,elysia,express,materialui,bulma,vlitejs,videojs,rollupjs,pkgroll,esbuild,jest,mysql,postgresql,electron,flutter,airflow,heroku,php,java,docker,aws,bun,eclipseide,chrome,chromium,brave,microsoftcopilot" />
 </a>
 
 ### 📈 Stats
