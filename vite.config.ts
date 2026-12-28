@@ -13,20 +13,15 @@ export default {
       serverEntry: 'server/index.ts',
       prerender: true
     }),
-    vikeLiteSolid(),
-    ...process.env.NODE_ENV === 'production' && process.platform !== 'win32' ? [
-      (await import('standaloner/vite')).default({
-        bundle: ['index', 'prerender'],
-        minify: true
-      })
-    ] : []
+    vikeLiteSolid()
   ],
   envPrefix: 'VITE_',
   server: {
     port: 3000
   },
   build: {
-    outDir: '../dist'
+    outDir: '../dist',
+    minify: true
   },
   resolve: {
     alias: {
