@@ -46,7 +46,7 @@ Here are some ideas to get you started:
 - [Puppeteer Stealth Launcher](https://github.com/node-ecosystem/puppeteer-stealth-launcher) ~ launch [Puppeteer](https://pptr.dev) as stealth and without advertisements
 - [Vike Lite](https://github.com/node-ecosystem/vike-lite) ~ lite version of [Vike](https://vike.dev) web framework
 - [Node Zip Stream](https://github.com/node-ecosystem/node-zip-stream) ~ minimal, dependency-free streaming ZIP reader/writer for Node.js
-- [Repo to LLM](https://github.com/node-ecosystem/repo-to-llm) ~ convert a source code of a GitHub repository into a single PDF to use as context of an LLM (also supported by [Arena AI](https://arena.ai))
+- [Repo to LLM](https://github.com/node-ecosystem/repo-to-llm) ~ convert a source code into a single PDF to use as context of an LLM (also supported by [Arena AI](https://arena.ai))
 - [vPure](https://github.com/node-ecosystem/vpure) ~ fast and lightweight HTML5 video and audio player inspired by [vLite](https://vlite.js.org)
 
 ### 📚 My created Templates
