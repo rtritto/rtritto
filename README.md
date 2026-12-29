@@ -39,8 +39,6 @@ Here are some ideas to get you started:
 
 ### 📦 My created Packages (from oldest to newest)
 - [Deprecated Packages](./DEPRECATED.md#-my-created-packages-from-oldest-to-newest)
-- [Mongodb Query Parser ESM](https://github.com/node-ecosystem/devtools-shared-esm/tree/esm/packages/query-parser) ~ fork of [mongodb-query-parser](https://github.com/mongodb-js/devtools-shared/tree/main/packages/query-parser) to support ESM
-- [Shell BSON Parser ESM](https://github.com/node-ecosystem/devtools-shared-esm/tree/esm/packages/shell-bson-parser) ~ fork of [shell-bson-parser](https://github.com/mongodb-js/devtools-shared/tree/main/packages/shell-bson-parser) to support ESM
 - [Mongo Solid](https://github.com/node-ecosystem/mongo-solid) ~ rebuild of [Mongo Express](https://github.com/mongo-express/mongo-express) using a modern technology stack
 - [Depatcher](https://github.com/node-ecosystem/depatcher) ~ apply patches (`.patch` files) to dependencies 
 - [Vite Patcher](https://github.com/node-ecosystem/vite-patcher) ~ patch [Vite](https://vite.dev)/[Vike](https://vike.dev) config to add plugins
